@@ -34,7 +34,7 @@
 ## 🛠️ Languages, Frameworks & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,tailwind,react,nodejs,express,flutter,spring,mysql,git,github" alt="C, C++, JavaScript, HTML, CSS, Tailwind CSS, React, Node.js, Express, Flutter, Spring, MySQL, Git and GitHub" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,tailwind,react,nodejs,express,flutter,spring,mysql,git,github" alt="C, C++, Java, JavaScript, HTML, CSS, Tailwind CSS, React, Node.js, Express, Flutter, Spring, MySQL, Git and GitHub" />
 </p>
 
 ## 🌐 Connect With Me
