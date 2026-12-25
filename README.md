@@ -33,24 +33,8 @@
 
 ## 🛠️ Languages, Frameworks & Tools
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,js" alt="C, C++, JavaScript" />
-</p>
-
-### Web Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,express" alt="HTML, CSS, Tailwind CSS, React, Node.js, Express" />
-</p>
-
-### App Development & Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,spring" alt="Flutter, Spring" />
-</p>
-
-### Databases & Developer Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github" alt="MySQL, Git, GitHub" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,tailwind,react,nodejs,express,flutter,spring,mysql,git,github" alt="C, C++, JavaScript, HTML, CSS, Tailwind CSS, React, Node.js, Express, Flutter, Spring, MySQL, Git and GitHub" />
 </p>
 
 ## 🌐 Connect With Me
