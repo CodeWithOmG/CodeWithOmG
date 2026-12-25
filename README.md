@@ -1,3 +1,4 @@
+
 <!--
   GitHub Profile README
   Username: CodeWithOmG
@@ -34,7 +35,7 @@
 ## 🛠️ Languages, Frameworks & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,tailwind,react,nodejs,express,flutter,spring,mysql,git,github" alt="C, C++, Java, JavaScript, HTML, CSS, Tailwind CSS, React, Node.js, Express, Flutter, Spring, MySQL, Git and GitHub" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,tailwind,react,nodejs,express,flutter,spring,mysql,git,github" alt="Languages, Frameworks and Tools" />
 </p>
 
 ## 🌐 Connect With Me
@@ -72,5 +73,5 @@
 ---
 
 <p align="center">
-  <i>“Keep learning, keep building, and keep improving.”</i>
+  <i>"Keep learning, keep building, and keep improving."</i>
 </p>
